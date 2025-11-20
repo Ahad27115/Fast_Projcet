@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-box{
+    border: 2px solid;
+    width: 456px;
+    height: 396px;
+    margin: 50px auto;
+    border-radius: 15px;
+    padding: 15px;
+    border-color: grey;
+    background-color: white;
+}
+input{
+    width: 100%;
+    height: 50px;
+    border-radius: 15px;
+    padding: 0 5px;
+    border: 2px solid transparent;
+    outline: 2px solid grey;
+}
+.one{
+    width: 100%;
+    padding: 10px 0;
+    font-size: 25px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    transition: 0.3s;
+    background-color:#1877F2;
+    height: 50px;
+}
+hr{
+    width: 100%;
+    margin: auto;
+    margin-top: 5px;
+    border-width: 2px;
+    color: grey;
+}
+.two{ margin-top: 20px;
+    font-size: 25px;
+    border: 2px;
+    background-color: #87e787;
+    width: 50%;
+    margin: auto;
+    height: 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.two:hover {
+    text-decoration: underline;
+}
+.love{
+    text-align: center;
+    padding: 10px;
+}
